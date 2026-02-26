@@ -1,0 +1,28 @@
+{
+  "name": "analytics-transformer",
+  "version": "1.0.0",
+  "description": "Kafka consumer/producer microservice with RxJS pipeline, env-driven batching, pluggable function modules, DLQ, and at-least-once semantics",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "kafkajs": "^2.2.4",
+    "pino": "^10.3.1",
+    "rxjs": "^7.8.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
